@@ -1,0 +1,174 @@
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .hero-content h1 {
+        font-size: 2.4rem;
+    }
+    
+    .details-container {
+        gap: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .nav-menu {
+        margin-top: 15px;
+        flex-wrap: wrap;
+    }
+    
+    .nav-menu li {
+        margin-left: 0;
+        margin-right: 15px;
+        margin-bottom: 10px;
+    }
+    
+    .user-menu {
+        margin-top: 15px;
+    }
+    
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+    
+    .form-group {
+        flex-direction: column;
+    }
+    
+    .form-group input {
+        border-radius: var(--border-radius);
+        margin-bottom: 10px;
+    }
+    
+    .form-group button {
+        border-radius: var(--border-radius);
+        padding: 15px;
+    }
+    
+    .search-options {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    
+    .features {
+        grid-template-columns: 1fr;
+    }
+    
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .wishlist-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+    
+    .wishlist-item-actions {
+        align-self: flex-end;
+    }
+    
+    .books-table {
+        overflow-x: auto;
+    }
+    
+    .books-table table {
+        min-width: 600px;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero {
+        padding: 50px 0;
+    }
+    
+    .hero-content h1 {
+        font-size: 1.8rem;
+    }
+    
+    .presentation, .popular-books {
+        padding: 50px 0;
+    }
+    
+    .presentation h2, .popular-books h2 {
+        font-size: 1.8rem;
+    }
+    
+    .books-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .details-cover i {
+        font-size: 6rem;
+    }
+    
+    .details-info h1 {
+        font-size: 1.8rem;
+    }
+    
+    .details-meta {
+        flex-direction: column;
+        gap: 5px;
+    }
+    
+    .details-actions {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .admin-actions {
+        flex-direction: column;
+    }
+}
+
+/* Accessibilité */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* Mode sombre */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --light-color: #2c3e50;
+        --dark-color: #ecf0f1;
+        --text-color: #161717;
+        --text-light: #bdc3c7;
+    }
+    
+    body {
+        background-color: #f5f7fa;
+        color: var(--text-color);
+    }
+    
+    .book-card, .feature, .no-results, .empty-wishlist,
+    .wishlist-item, .books-table, .modal-content,
+    .results-header, .book-details {
+        background-color: #1e1e1e;
+        color: var(--text-color);
+    }
+    
+    .form-control input,
+    .form-control textarea,
+    .form-control select {
+        background-color: #ffffff;
+        color: black;
+        border-color: #444;
+    }
+    
+    .books-table th {
+        background-color: #2c3e50;
+    }
+    
+    .books-table tr:hover {
+        background-color: #2c2c2c;
+    }
+}

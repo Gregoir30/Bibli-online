@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+@import url('header.css');
+@import url('footer.css');
+
+/* General Body Styles */
+body {
+    
+}
+a:hover {
+    color: #d4b375;
+    text-decoration: underline;
+}
+
+/* Button Styles */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 500;
+    text-align: center;
+    transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+    cursor: pointer;
+    border: 1px solid transparent;
+}
+
+.btn-primary {
+    background-color: #cda45e;
+    color: #fff;
+    border-color: #cda45e;
+}
+
+.btn-primary:hover {
+    background-color: #b89147;
+    border-color: #b89147;
+    color: #fff;
+    text-decoration: none;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: #cda45e;
+    border-color: #cda45e;
+}
+
+.btn-secondary:hover {
+    background-color: #cda45e;
+    color: #fff;
+    text-decoration: none;
+}
+
+.btn-danger {
+    background-color: #e74c3c;
+    color: #fff;
+    border-color: #e74c3c;
+}
+
+.btn-danger:hover {
+    background-color: #c0392b;
+    border-color: #c0392b;
+    color: #fff;
+    text-decoration: none;
+}
+
+/* General Section Styling */
+section {
+    padding: 60px 0;
+}
+
+/* General Container Styles */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
